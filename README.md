@@ -5,6 +5,5 @@
     void ff_final(const char *filename, const char *R, const char *Rb, int O, int mumed, const char *trigger)
     quindi input: file con istogrammi, "R=", "Rb=", 0 o 1 per etaincl o ptincl, 0 per media&sigma o 1 per median&width, stringa per il trigger)
 
+![Test Status](https://img.shields.io/badge/status-success-brightgreen)
 
-
-    <span style="color:blue">Questo testo sarà blu.</span>
