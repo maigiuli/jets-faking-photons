@@ -14,4 +14,9 @@
 
     fa dei plot dei pesi di gammajets e dijets, per confrontarli (peso totale e singoli contributi al peso totale. )
 
+# transverse_mass.C + transverse_mass_CR.C
+
+    plot di diverse variabili in SR (.C) e in CR non-isol (_CR.C) per Monte Carlo e dati. I dati in CR vengono riscalati con i fake factors. 
+    Bisogna dare in input: file .root in cui ci siano istogrammi con i fake factors, nome istogramma, int legato alla variabile, nomi di variabili, Nbin e min e max dell'istogramma. 
+    Quello in CR sembra non funzionare. 
 
