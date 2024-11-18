@@ -10,20 +10,20 @@
 
 ![Static Badge](https://img.shields.io/badge/preliminary-studies-brightgreen?style=for-the-badge&logoColor=violet)
 
-#track_vs_calo_plot_diff.C
+# track_vs_calo_plot_diff.C
 
     check fake factors stability in ogni bin di eta per diversi bin di pT ("stability*.pdf") e produce sempre le colormap pT vs eta. 
 
-#track_vs_calo_plot_many.C
+# track_vs_calo_plot_many.C
 
     produce dei plot 2D pt vs eta con fake factor e purezze, sempre nel primo approccio fallimentare senza usare l'estrapolazione. 
 
-#track_vs_calo_plot_nn.C
+# track_vs_calo_plot_nn.C
 
     produce dei plot 2D track isolation vs calo isolation usando le "nuove ntuple". Chissà cosa erano allora le nuove ntuple? 
     Plot di output si trovano nella dir: nn_track_vs_calo
 
-#track_vs_plot_diff_many.C
+# track_vs_plot_diff_many.C
 
     tentativo preliminare di calcolare le fake rate senza metodo di estrapolazione degli istogrammi di isolamento. 
     Produce colormap 2D di purezza e fake rate per diversi bin di pT e bin di eta a scelta
